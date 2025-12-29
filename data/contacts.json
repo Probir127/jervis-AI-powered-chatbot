@@ -1,0 +1,78 @@
+[
+    {
+        "name": "sister",
+        "display_name": "Sister",
+        "alternative_names": [
+            "my sister",
+            "sis"
+        ],
+        "number": "01730466868",
+        "favorite": true
+    },
+    {
+        "name": "karim",
+        "display_name": "Karim Khan",
+        "alternative_names": [
+            "karim bhai",
+            "khan"
+        ],
+        "number": "8801722222222",
+        "favorite": true
+    },
+    {
+        "name": "sajjad",
+        "display_name": "Sajjad Ahmed",
+        "alternative_names": [
+            "sajjad bhai",
+            "ahmed",
+            "sajjad"
+        ],
+        "number": "01611535347",
+        "favorite": false
+    },
+    {
+        "name": "nadia",
+        "display_name": "Nadia Rahman",
+        "alternative_names": [
+            "nadia apa",
+            "rahman"
+        ],
+        "number": "8801744444444",
+        "favorite": false
+    },
+    {
+        "name": "mom",
+        "display_name": "Mother",
+        "alternative_names": [
+            "mum",
+            "ma",
+            "ammu"
+        ],
+        "number": "8801727264646",
+        "favorite": true
+    },
+    {
+        "name": "dad",
+        "display_name": "Father",
+        "alternative_names": [
+            "abbu",
+            "baba",
+            "father",
+            "dad"
+        ],
+        "number": "8801971047517",
+        "favorite": true
+    },
+    {
+        "name": "myself",
+        "display_name": "Sohom",
+        "alternative_names": [
+            "me",
+            "my number",
+            "owner",
+            "sohom"
+        ],
+        "number": "8801711162048",
+        "favorite": false
+    }
+]
